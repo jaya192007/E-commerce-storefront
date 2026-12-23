@@ -44,13 +44,35 @@ function Home({ addToCart }) {
     });
 
   if (loading) return <Loader />;
-
   if (error) return <p>{error}</p>;
 
   return (
     <div className="home">
-      <h1>Welcome to My Store</h1>
-      <p>Explore our products!</p>
+
+      <section className="welcome-banner">
+        <div className="banner-content">
+          <span className="banner-tag">WELCOME TO MY STORE</span>
+          <h1>Find Something<br />You'll Love.</h1>
+          <p>
+            Discover our collection of products,
+            thoughtfully selected for you.
+          </p>
+          
+        </div>
+
+        <div className="banner-decoration">
+          <span>MY</span>
+          <strong>STORE.</strong>
+          <p>SHOP YOUR STYLE</p>
+        </div>
+      </section>
+
+      <div id="products" className="products-heading">
+        <div>
+          <h2>Explore Our Products</h2>
+          <p>Find the perfect products for you.</p>
+        </div>
+      </div>
 
       <div className="filters">
         <input
@@ -65,7 +87,6 @@ function Home({ addToCart }) {
           onChange={(e) => setCategory(e.target.value)}
         >
           <option value="all">All Categories</option>
-
           {categories.map((item) => (
             <option key={item} value={item}>
               {item}
@@ -96,11 +117,9 @@ function Home({ addToCart }) {
           <p>No products found.</p>
         )}
       </div>
+
     </div>
   );
 }
 
 export default Home;
-
-
-

@@ -5,6 +5,7 @@ import "./App.css";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 
 import Navbar from "./components/Navbar";
+import Welcome from "./pages/Welcome";
 import Home from "./pages/Home";
 import ProductDetails from "./pages/ProductDetails";
 import Cart from "./pages/Cart";
@@ -59,27 +60,40 @@ function App() {
 
   return (
     <BrowserRouter>
-      <Navbar cartCount={cartCount} />
-
       <Routes>
+        <Route path="/" element={<Welcome />} />
+
         <Route
-          path="/"
-          element={<Home addToCart={addToCart} />}
+          path="/shop"
+          element={
+            <>
+              <Navbar cartCount={cartCount} />
+              <Home addToCart={addToCart} />
+            </>
+          }
         />
 
         <Route
           path="/product/:id"
-          element={<ProductDetails addToCart={addToCart} />}
+          element={
+            <>
+              <Navbar cartCount={cartCount} />
+              <ProductDetails addToCart={addToCart} />
+            </>
+          }
         />
 
         <Route
           path="/cart"
           element={
-            <Cart
-              cart={cart}
-              removeFromCart={removeFromCart}
-              updateQuantity={updateQuantity}
-            />
+            <>
+              <Navbar cartCount={cartCount} />
+              <Cart
+                cart={cart}
+                removeFromCart={removeFromCart}
+                updateQuantity={updateQuantity}
+              />
+            </>
           }
         />
 
@@ -90,6 +104,4 @@ function App() {
 }
 
 export default App;
-
-
 

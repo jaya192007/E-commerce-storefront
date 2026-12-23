@@ -1,17 +1,23 @@
 
-import { Link } from "react-router-dom";
+import { Link, NavLink } from "react-router-dom";
 
 function Navbar({ cartCount }) {
   return (
-    <nav>
-      <h2>My Store</h2>
+    <nav className="navbar">
+      <Link to="/" className="store-logo">
+        <span className="logo-icon">M</span>
+        <span>My Store</span>
+      </Link>
 
-      <div>
-        <Link to="/">Home</Link>
+      <div className="nav-links">
+        <NavLink to="/" end>
+          Home
+        </NavLink>
 
-        <Link to="/cart">
-          Cart ({cartCount})
-        </Link>
+        <NavLink to="/cart" className="cart-link">
+          <span>🛒</span> Cart
+          <span className="cart-count">{cartCount}</span>
+        </NavLink>
       </div>
     </nav>
   );

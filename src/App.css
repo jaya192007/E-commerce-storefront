@@ -202,3 +202,268 @@ p {
   }
 }
 
+/* Professional Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 55px;
+  background: #ffffff;
+  color: #263343;
+  border-bottom: 1px solid #e8e8e8;
+  box-shadow: 0 3px 15px rgba(0, 0, 0, 0.04);
+}
+
+.store-logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #263343;
+  text-decoration: none;
+  font-size: 23px;
+  font-weight: 700;
+}
+
+.logo-icon {
+  background: #52677f;
+  color: white;
+  width: 38px;
+  height: 38px;
+  display: grid;
+  place-items: center;
+  border-radius: 10px;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+.nav-links a {
+  color: #52677f;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  color: #b99b65;
+}
+
+.cart-count {
+  background: #52677f;
+  color: white;
+  padding: 3px 8px;
+  border-radius: 20px;
+  font-size: 12px;
+}
+
+@media (max-width: 600px) {
+  .navbar {
+    padding: 15px 20px;
+  }
+
+  .nav-links {
+    gap: 15px;
+  }
+}
+
+/* Welcome Banner */
+.welcome-banner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 300px;
+  padding: 45px 55px;
+  margin: 15px 0 40px;
+  border-radius: 16px;
+  background: linear-gradient(120deg, #e7edf3, #f4eedf);
+  overflow: hidden;
+}
+
+.banner-content {
+  max-width: 520px;
+}
+
+.banner-tag {
+  color: #b99b65;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.banner-content h1 {
+  color: #35495f;
+  font-size: 43px;
+  line-height: 1.2;
+  margin: 18px 0;
+}
+
+.banner-content p {
+  color: #687787;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.banner-button {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 13px 23px;
+  background: #52677f;
+  color: white;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.banner-button:hover {
+  background: #35495f;
+}
+
+.banner-decoration {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 250px;
+  height: 200px;
+  border: 1px solid rgba(82, 103, 127, 0.25);
+  border-radius: 50%;
+  color: #52677f;
+  transform: rotate(-8deg);
+}
+
+.banner-decoration span {
+  font-size: 20px;
+  letter-spacing: 5px;
+}
+
+.banner-decoration strong {
+  font-size: 38px;
+}
+
+.banner-decoration p {
+  font-size: 10px;
+  letter-spacing: 3px;
+  margin-top: 8px;
+}
+
+.products-heading h2 {
+  color: #35495f;
+  margin-bottom: 5px;
+}
+
+.products-heading p {
+  color: #7e8995;
+}
+
+@media (max-width: 600px) {
+  .welcome-banner {
+    padding: 30px 22px;
+  }
+
+  .banner-content h1 {
+    font-size: 32px;
+  }
+
+  .banner-decoration {
+    display: none;
+  }
+}
+
+/* Welcome Page */
+.welcome-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 60px 10%;
+  background: linear-gradient(135deg, #f5f5f2, #e7edf3);
+  color: #35495f;
+}
+
+.welcome-content {
+  max-width: 550px;
+}
+
+.welcome-label {
+  color: #b99b65;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 4px;
+}
+
+.welcome-content h1 {
+  font-size: 70px;
+  margin: 20px 0;
+  font-weight: 700;
+}
+
+.welcome-content h1 span {
+  color: #b99b65;
+}
+
+.welcome-content p {
+  font-size: 17px;
+  line-height: 1.8;
+  color: #687787;
+  max-width: 420px;
+}
+
+.start-shopping-btn {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 15px 30px;
+  background: #52677f;
+  color: white;
+  text-decoration: none;
+  border-radius: 7px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.start-shopping-btn:hover {
+  background: #35495f;
+  transform: translateY(-2px);
+}
+
+.welcome-side {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  padding: 55px 35px;
+  border: 1px solid #b99b65;
+  border-radius: 50%;
+  transform: rotate(-8deg);
+  color: #52677f;
+}
+
+.welcome-side strong {
+  font-size: 30px;
+}
+
+.welcome-side span {
+  letter-spacing: 4px;
+  font-size: 12px;
+}
+
+@media (max-width: 700px) {
+  .welcome-page {
+    flex-direction: column;
+    justify-content: center;
+    gap: 50px;
+    padding: 40px 25px;
+  }
+
+  .welcome-content h1 {
+    font-size: 48px;
+  }
+
+  .welcome-side {
+    padding: 35px 25px;
+  }
+}
+
